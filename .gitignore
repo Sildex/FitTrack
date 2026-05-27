@@ -1,6 +1,9 @@
 # private / personal files
 private/
 
+# Claude Code project settings
+.claude/
+
 # dependencies
 node_modules/
 
